@@ -6,7 +6,8 @@
 <p>Now 2012, I have decided to upload my sample WPF application, which shows how to use the A* Pathfinding dll in one of your own projects!&nbsp; Be it a PC project, Xbox XNA project or a Windows Phone project, you can now use this assembly, as shown in my
  sample.&nbsp;</p>
 <p><br>
-<img title="AStarEngineSample_100x100.jpg" src="http://i3.codeplex.com/Download?ProjectName=astarpathfindingapp&DownloadId=476944" alt="AStarEngineSample_100x100.jpg"></p>
+<img title="AStarEngineSample_100x100.jpg" src="https://github.com/TemporalWars/AStarPathfinding/blob/master/Home_AStarEngineSample_100x100.jpg" >
+</p>
 <p><strong>See My YouTube Videos :)<br>
 </strong></p>
 <ol>
